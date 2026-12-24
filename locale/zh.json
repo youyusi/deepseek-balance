@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek 余额",
+    "description": "在输入框下方的状态栏中显示 DeepSeek 可用余额。点击余额可查看总余额、充值余额和赠金明细，手动刷新，或查看余额不可用的原因。插件通过 DeepSeek 余额接口读取 API 密钥余额，并在已登录时回退到 DeepSeek 账户余额。"
+  }
+}

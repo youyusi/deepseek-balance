@@ -1,0 +1,16 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsb-wallet" x1="8" y1="10" x2="29" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DB9FB" />
+      <stop offset="1" stop-color="#3650DE" />
+    </linearGradient>
+    <linearGradient id="dsb-flap" x1="12" y1="15" x2="26" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9ECFF" />
+      <stop offset="1" stop-color="#8CCBFF" />
+    </linearGradient>
+  </defs>
+  <rect x="7" y="10" width="22" height="18" rx="4.5" fill="url(#dsb-wallet)" />
+  <path d="M8.5 16H24.5C27.26 16 29.5 18.24 29.5 21C29.5 23.76 27.26 26 24.5 26H8.5V16Z" fill="url(#dsb-flap)" />
+  <circle cx="24.25" cy="21" r="2.25" fill="#3650DE" />
+  <path d="M12 13H20.5" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8" stroke-linecap="round" />
+</svg>

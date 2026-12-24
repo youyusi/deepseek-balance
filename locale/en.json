@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek balance",
+    "description": "Shows the available DeepSeek balance as a compact pill in the composer dock. Select the pill to open the total, top-up, and granted credit breakdown, refresh the reading, or see why the balance is unavailable. Reads API-key balances through DeepSeek's balance endpoint and falls back to the signed-in DeepSeek account when available."
+  }
+}
